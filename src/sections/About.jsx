@@ -5,7 +5,7 @@ import Button from "../components/Button.jsx";
 const About = () => {
     const [hasCopied, setHasCopied] = useState(false);
     const handleCopy = () => {
-        navigator.clipboard.writeText('rushikeshpawar@gmail.com');
+        navigator.clipboard.writeText('shivampatil2309@gmail.com');
 
         setHasCopied(true);
         setTimeout(() => {
@@ -19,9 +19,8 @@ const About = () => {
                     <div className="grid-container">
                         <img src="/assets/grid1.png" alt="grid-1" className="w-full sm:h-[276px] h-fit object-contain"/>
                         <div>
-                            <p className="grid-headtext">Hi, I'm Rushikesh</p>
-                            <p className="grid-subtext">With 2 years of experience , I have honed my skills in frontened
-                            & backened development , with a focus on animated 3D websites</p>
+                            <p className="grid-headtext">Hi, I'm Shivam</p>
+                            <p className="grid-subtext">With a solid engineering background, I have honed my skills in DevOps, with a focus on cloud infrastructure, CI/CD, and automation.</p>
                         </div>
                     </div>
                 </div>
@@ -30,7 +29,7 @@ const About = () => {
                         <img src="/assets/TechStack.jpg" alt="grid-2" className="w-full sm:h-[276px] h-fit object-contain"/>
                         <div>
                             <p className="grid-headtext">Tech Stack</p>
-                            <p className="grid-subtext">I specialize in Javascript with a focus on ReactJS & Python</p>
+                            <p className="grid-subtext">I specialize in CI/CD pipelines, Docker, Kubernetes, AWS, and automation scripting.</p>
                         </div>
                     </div>
                 </div>
@@ -76,7 +75,7 @@ const About = () => {
                         </div>
                         <div className="copy-container" onClick={handleCopy}>
                             <img src={hasCopied ? 'assets/tick.svg': 'assets/copy.svg'} alt="copy"/>
-                            <p className="lg:text-2xl md:text-xl font-medium text-gray_gradient text-white">rushikeshpawar@gmail.com</p>
+                            <p className="lg:text-2xl md:text-xl font-medium text-gray_gradient text-white">shivampatil2309@gmail.com</p>
                         </div>
                     </div>
                 </div>

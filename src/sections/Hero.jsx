@@ -24,7 +24,7 @@ const Hero = () => {
             {/* Text Block */}
             <div className="w-full max-w-4xl text-center px-4">
                 <p className="sm:text-3xl text-2xl font-medium text-white font-generalsans">
-                    Hi, I'm Rushikesh <span className="waving-hand">👋</span>
+                    Hi, I'm Shivam <span className="waving-hand">👋</span>
                 </p>
                 <p className="hero_tag text-gray_gradient mt-2">
                     Building Products & Brands

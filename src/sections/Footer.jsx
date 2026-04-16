@@ -21,7 +21,7 @@ const Footer = () => {
                 </div>
             </div>
 
-            <p className="text-white-500">© 2024 Rushikesh Pawar. All rights reserved.</p>
+            <p className="text-white-500">© 2024 Shivam Patil. All rights reserved.</p>
         </section>
     )
 }

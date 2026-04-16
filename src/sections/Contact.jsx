@@ -29,9 +29,9 @@ const Contact = () => {
                 'template_57976jm',
                 {
                     from_name: form.name,
-                    to_name: 'Rushikesh',
+                    to_name: 'Shivam',
                     from_email: form.email,
-                    to_email: 'rushikeshpawar1814@gmail.com',
+                    to_email: 'shivampatil2309@gmail.com',
                     message: form.message
                 },'x3GCZlcQ_E7cAzTxT')
 
